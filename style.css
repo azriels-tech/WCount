@@ -1,0 +1,38 @@
+.container{
+	margin-left: 350px;
+	margin-right: 340px;
+}
+
+.display{
+	text-align: center;
+	font-family: sans-serif;
+}
+
+.result{
+	font-size: 35.2px;
+}
+
+.btn-border{
+	text-align: center;
+}
+
+.btn{
+	font-family: Segoe UI;
+	font-size: 40px;
+	height: 50px;
+	justify-content: center;
+	align-items: center;
+	color: blue;
+	display: inline-flex; 
+  	justify-content: center; 
+  	align-items: center;     
+  	height: 50px;
+  	width: 150px;
+  	border: none;
+  	margin-top: 20px;
+  	border-radius: 20px;
+}
+
+button:hover{
+	color: red;
+}
